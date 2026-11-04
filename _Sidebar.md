@@ -5,4 +5,6 @@
 - [Using AuthSync](Using-AuthSync)
 - [Privacy](Privacy)
 
-[Download](https://github.com/drecrumbs/AuthSync/releases/latest)
+[Extension zip](https://github.com/drecrumbs/AuthSync/releases/latest)
+
+Mac App Store — coming soon

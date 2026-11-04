@@ -8,7 +8,11 @@ AuthSync does not read page content, cookies, or passwords, and it does not send
 
 ## Download
 
-Get the latest zip from the [releases page](https://github.com/drecrumbs/AuthSync/releases/latest). Unzip it. Inside is an `extension` folder.
+![Download on the Mac App Store, coming soon](mac-app-store-badge.png)
+
+The Mac App Store button is not active yet.
+
+Install it today from the [latest extension zip](https://github.com/drecrumbs/AuthSync/releases/latest). Unzip it. Inside is an `extension` folder.
 
 ## Install
 
