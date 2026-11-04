@@ -10,7 +10,7 @@ AuthSync does not read page content, cookies, or passwords, and it does not send
 
 ![Download on the Mac App Store, coming soon](mac-app-store-badge.png)
 
-The Mac App Store is how AuthSync is installed. The button is not active yet.
+The Mac App Store is how AuthSync is installed (Pending Review).
 
 ## Manual install
 
