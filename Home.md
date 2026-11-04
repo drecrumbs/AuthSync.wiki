@@ -10,14 +10,14 @@ AuthSync does not read page content, cookies, or passwords, and it does not send
 
 ![Download on the Mac App Store, coming soon](mac-app-store-badge.png)
 
-The Mac App Store button is not active yet.
+The Mac App Store is how AuthSync is installed. The button is not active yet.
 
-Install it today from the [latest extension zip](https://github.com/drecrumbs/AuthSync/releases/latest). Unzip it. Inside is an `extension` folder.
+## Manual install
 
-## Install
+These steps install the extension yourself, instead of from the Mac App Store. Download the [latest extension zip](https://github.com/drecrumbs/AuthSync/releases/latest) and unzip it. Inside is an `extension` folder.
 
-- [Safari](Install-on-Safari) on macOS. Xcode builds the small host app Safari requires.
-- [Chrome and Firefox](Install-on-Chrome-and-Firefox). Load the unzipped `extension` folder directly.
+- [Safari](Manual-install-on-Safari) on macOS. Xcode builds the small host app Safari requires.
+- [Chrome and Firefox](Manual-install-on-Chrome-and-Firefox). Load the unzipped `extension` folder directly.
 
 Then [add your sites](Using-AuthSync).
 

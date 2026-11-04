@@ -1,6 +1,8 @@
-# Install on Safari
+# Manual install on Safari
 
-Safari only loads a web extension from a native Mac app. Xcode's converter builds that app from the extension folder in the release zip.
+The Mac App Store is the intended way to install AuthSync. These steps build it yourself from the release zip.
+
+Safari only loads a web extension from a native Mac app. Xcode's converter builds that app from the `extension` folder in the zip.
 
 ## Requirements
 

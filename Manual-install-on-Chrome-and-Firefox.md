@@ -1,4 +1,6 @@
-# Install on Chrome and Firefox
+# Manual install on Chrome and Firefox
+
+The Mac App Store is the intended way to install AuthSync. These steps load the extension yourself.
 
 Download the zip from the [latest release](https://github.com/drecrumbs/AuthSync/releases/latest) and unzip it. You want the `extension` folder inside.
 
