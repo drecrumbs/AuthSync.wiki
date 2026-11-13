@@ -5,6 +5,6 @@
 - [Using AuthSync](Using-AuthSync)
 - [Privacy](Privacy)
 
-Mac App Store — coming soon
+[Mac App Store](https://apps.apple.com/us/app/authsync-tabs/id6830382187)
 
 [Extension zip](https://github.com/drecrumbs/AuthSync/releases/latest)
