@@ -2,6 +2,8 @@
 
 Click the AuthSync toolbar button. Add the hostnames you want refreshed, and leave automatic refresh on.
 
+If nothing refreshes, start with [Nothing refreshed](Nothing-refreshed).
+
 ## Watched domains
 
 Add a hostname such as `atlassian.net` or `jira.company.com`. Subdomains match automatically, and pasting a full URL is fine. AuthSync only reloads tabs on hostnames in this list.
